@@ -8,7 +8,8 @@ class Appointment:
     patient_name: str
     doctor_id: int
     start_at: datetime
-    time_zone: str = "Asia/Qyzylorda"
+    time_zone: str = "Asia/Almaty"
+    time_zone: str = "Asia/Almaty"
     status: str = "Белсенді"
 
     def __post_init__(self):
