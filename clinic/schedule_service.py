@@ -10,7 +10,7 @@ class ScheduleService:
 
     def add(self, appointment: Appointment):
         self.appointments.append(appointment)
-
+# Пациент жазылуын болдырмау әдісі.
     def cancel(self, appointment_id: int):
         for a in self.appointments:
             if a.id == appointment_id and a.status == "Белсенді":
