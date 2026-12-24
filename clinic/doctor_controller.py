@@ -5,7 +5,7 @@ class DoctorController:
     # Дәрігерлер тізімі маршрутының қарапайым контроллері.
     def list_doctors(self):
         return list(self.doctors)
-
+# Мамандығы бойынша дәрігерлерді сүзу.
     # Мамандығы бойынша сүзу маршруты.
     def filter_by_specialty(self, specialty=None):
         if not specialty:
