@@ -1,7 +1,7 @@
 class DoctorController:
     def __init__(self, doctors):
         self.doctors = doctors
-
+# Дәрігерлердің толық тізімін көрсету.
     # Дәрігерлер тізімі маршрутының қарапайым контроллері.
     def list_doctors(self):
         return list(self.doctors)
