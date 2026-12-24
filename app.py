@@ -1,3 +1,4 @@
+import os
 import tkinter as tk
 from tkinter import ttk, messagebox
 from datetime import datetime, date, time, timedelta
@@ -11,6 +12,13 @@ class ClinicApp(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("ClinicDesk — қабылдау кестесі")
+	        icon_path = os.path.join(
+            os.path.dirname(os.path.abspath(__file__)),
+            "clinic-logo.ico"
+        )
+        self.iconbitmap(default=icon_path)
+
+self.iconbitmap(default=icon_path)
         self.geometry("1080x700")
         self.minsize(900, 600)
         self.configure(bg="#f3f6fb")
