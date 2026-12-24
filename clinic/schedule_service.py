@@ -28,7 +28,7 @@ class ScheduleService:
             a.doctor_id == doctor_id and a.start_at == start_at and a.status == "Белсенді"
             for a in self.appointments
         )
-
+# Дәрігердің бос уақыттарын іздеу әдісі.
     def find_free_slots(self, day: date, doctor_id: int):
         if day.weekday() >= 5 or day in self.holidays:
             return []
