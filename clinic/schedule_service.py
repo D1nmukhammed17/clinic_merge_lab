@@ -20,14 +20,8 @@ class ScheduleService:
 
     def is_available(self, start_at: datetime, doctor_id: int):
         # Демалыс күндері + мерекелер тексерісі.
-        if start_at.weekday() >= 5 or start_at.date() in self.holidays:
-            return False
-        if start_at.time() < time(9, 0) or start_at.time() >= time(18, 0):
-            return False
-        return not any(
-            a.doctor_id == doctor_id and a.start_at == start_at and a.status == "Белсенді"
-            for a in self.appointments
-        )
+        if start_at.date() in self.holidays:
+    return False
 # Дәрігердің бос уақыттарын іздеу әдісі.
     def find_free_slots(self, day: date, doctor_id: int):
         if day.weekday() >= 5 or day in self.holidays:
